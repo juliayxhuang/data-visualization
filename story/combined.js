@@ -530,7 +530,7 @@ function drawCrowd() {
   const maxMin = Math.max(10, Math.ceil(crowd.reduce((m, x) => Math.max(m, x.T), 0) / 5) * 5);
   const X = m => padL + (m / maxMin) * (Wc - padL - padR), Y = f => Hc - padB - f * (Hc - padB - padT);
   const nowMin = crowdRun ? (ctx.currentTime - crowdRun.t0) : null;
-  c.font = '14px "ABC Gramercy Trial", Georgia, serif'; c.textBaseline = 'alphabetic';
+  c.font = '14px "Gramercy Local", "ABC Gramercy Trial", Georgia, serif'; c.textBaseline = 'alphabetic';
   for (let m = 0; m <= maxMin; m += 5) {
     c.strokeStyle = 'rgba(207,11,46,.12)'; c.lineWidth = 1; c.beginPath(); c.moveTo(X(m), padT); c.lineTo(X(m), Hc - padB); c.stroke();
     c.fillStyle = '#cf0b2e'; c.fillText(m === 0 ? '0 min (modeled)' : String(m), X(m) - (m === 0 ? 2 : 6), Hc - 10);

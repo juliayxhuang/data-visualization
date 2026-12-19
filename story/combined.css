@@ -1,11 +1,17 @@
 /* The Big O — combined draft. Red on white. Font: ABC Gramercy Trial, used only if it is installed on the viewing computer
    (no font files are embedded or committed: the trial license does not allow web use); everyone else sees Georgia.
    Groups are told apart with opacity, not hue: --o-* below. */
+/* Gramercy for local preview: the installed font if the browser allows it, otherwise the copies in
+   fonts-local/ (git-ignored, never published). Anywhere without either, Georgia is used. */
+@font-face { font-family: "Gramercy Local"; font-style: normal; font-weight: 400; src: local("ABC Gramercy Trial Regular"), local("ABCGramercyTrial-Regular"), url("fonts-local/ABCGramercyTrial-Regular.otf") format("opentype"); }
+@font-face { font-family: "Gramercy Local"; font-style: italic; font-weight: 400; src: local("ABC Gramercy Trial Regular Italic"), local("ABCGramercyTrial-RegularItalic"), url("fonts-local/ABCGramercyTrial-RegularItalic.otf") format("opentype"); }
+@font-face { font-family: "Gramercy Local"; font-style: normal; font-weight: 700; src: local("ABC Gramercy Trial Bold"), local("ABCGramercyTrial-Bold"), url("fonts-local/ABCGramercyTrial-Bold.otf") format("opentype"); }
+@font-face { font-family: "Gramercy Local"; font-style: italic; font-weight: 700; src: local("ABC Gramercy Trial Bold Italic"), local("ABCGramercyTrial-BoldItalic"), url("fonts-local/ABCGramercyTrial-BoldItalic.otf") format("opentype"); }
 :root {
   color-scheme: light;
   --red: #cf0b2e;
   --red-rgb: 207, 11, 46;
-  --serif: "ABC Gramercy Trial", Georgia, "Times New Roman", serif;
+  --serif: "Gramercy Local", "ABC Gramercy Trial", Georgia, "Times New Roman", serif;
   --o-dim: .22;      /* groups not in focus */
   --o-soft: .55;     /* secondary marks */
 }
@@ -391,3 +397,6 @@ select { background-color: #fff !important; background-image: url("data:image/sv
 /* more room between the question and the Woman/Man and orientation options */
 .identity-question h2 { margin-bottom: 6.5rem; }
 @media (max-width: 600px) { .identity-question h2 { margin-bottom: 3rem; } }
+
+/* "Th" ligature on the title (letter-spacing would otherwise switch ligatures off) */
+.title-words { font-variant-ligatures: common-ligatures discretionary-ligatures; font-feature-settings: "liga" 1, "dlig" 1; }

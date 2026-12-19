@@ -147,3 +147,5 @@
 - Student scrapped the linked-word underlines and hover highlights; removed from HTML, JS and CSS (bold words are plain bold again). The extra space after the pairing intro stays. Not pushed yet.
 - Student removed the line above "Studies used".
 - Student asked for more space between "Which group would you like to explore?" and the choice drawings (heading margin 3rem → 6.5rem; 3rem on phones).
+- Student could not see Gramercy in their own browser (Safari, and privacy-protected Firefox, hide user-installed fonts from web pages). Added @font-face rules ("Gramercy Local") that use the installed font if allowed, else copies of the four used styles in story/fonts-local/, which is git-ignored and never published (trial license forbids public repositories and web use). Elsewhere the page falls back to Georgia.
+- Student asked for the Gramercy "Th" ligature on "The Big". Ligatures forced on for the title (font-variant-ligatures + liga/dlig), because its negative letter-spacing makes browsers switch them off. Applies only where Gramercy loads; Georgia has no ligatures. Not pushed yet.
