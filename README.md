@@ -4,7 +4,7 @@ This is a research and reading scaffold for a student-led article. The title, th
 
 ## Run
 
-Open `index.html` in a browser. It uses browser-default HTML and needs no build step, dependency, or local server.
+Open `index.html` (it goes straight to the story, `story/combined.html`) through a local server: `python3 -m http.server 8000`, then http://localhost:8000/. The earlier reading scaffold is `reading-draft.html`.
 
 ## Project map
 
